@@ -1,0 +1,14 @@
+test_add_and_persist_medicine (test_pharmacy.PharmacyStockManagerTests.test_add_and_persist_medicine) ... ok
+test_delete_medicine (test_pharmacy.PharmacyStockManagerTests.test_delete_medicine) ... ok
+test_expiry_report_statuses (test_pharmacy.PharmacyStockManagerTests.test_expiry_report_statuses) ... ok
+test_low_stock_report (test_pharmacy.PharmacyStockManagerTests.test_low_stock_report) ... ok
+test_reject_invalid_expiry_date (test_pharmacy.PharmacyStockManagerTests.test_reject_invalid_expiry_date) ... ok
+test_reject_negative_quantity (test_pharmacy.PharmacyStockManagerTests.test_reject_negative_quantity) ... ok
+test_search_by_active_ingredient (test_pharmacy.PharmacyStockManagerTests.test_search_by_active_ingredient) ... ok
+test_stock_cannot_become_negative (test_pharmacy.PharmacyStockManagerTests.test_stock_cannot_become_negative) ... ok
+test_update_stock (test_pharmacy.PharmacyStockManagerTests.test_update_stock) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK
