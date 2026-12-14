@@ -1,0 +1,7 @@
+id,name,active_ingredient,quantity,expiry_date,category
+1,Paracetamol 500 mg,Paracetamol,120,2027-12-31,Pain relief
+2,Ibuprofen 200 mg,Ibuprofen,8,2027-03-31,Anti-inflammatory
+3,Vitamin C 1000 mg,Ascorbic acid,3,2028-06-30,Supplement
+4,Antacid Tablets,Calcium carbonate,24,2026-12-28,Digestive
+5,Saline Nasal Spray,Sodium chloride,16,2026-11-30,Nasal care
+6,Allergy Relief,Cetirizine,42,2027-08-15,Antihistamine
