@@ -1,0 +1,6 @@
+# Core terminal application: Python 3.9+ standard library only.
+# Notebook analysis dependencies:
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+nbformat>=5.9
